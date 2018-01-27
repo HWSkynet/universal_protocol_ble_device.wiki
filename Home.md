@@ -15,7 +15,7 @@ UPBD(Universal Protocol for Bluetooth low energy Device)是一个开放的应用
 
 ## 协议栈
 
-![ble_layer](image\ble_layer.png)
+![ble_layer](https://github.com/HWSkynet/universal_protocol_ble_device/wiki/image/ble_layer.png)
 
 UPBD工作在BLE协议栈的应用层，使用UPBD所规定的服务，便可以与使用UPBD标准通信服务的设备直接通信。
 
