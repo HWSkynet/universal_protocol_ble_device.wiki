@@ -1,4 +1,3 @@
-# UPBD - class B  *[v0.2.1]()*
 
 class B 是UPBD协议族的第一个实例化class，是针对指针式智能手表与智能手机之间通信所设计的一个特例class，第一个通用协议请参阅class Air.
 
